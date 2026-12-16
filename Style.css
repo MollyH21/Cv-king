@@ -1,12 +1,22 @@
 :root{
     --primary: #00b11c;
     --secondary: #f0cc29;
+    --font: Chalk;
+}
+
+@font-face {
+    font-family: Chalk;
+    src: url(Chalk.otf);
+}
+
+body{
+    font-family: var(--font);
+    font-size: larger;
 }
 
 header{
-    font-size: large;
-    max-width: 400lix;
-    border-radius: 200lix;
+    max-width: 400px;
+    border-radius: 200px;
     margin-left: auto;
     margin-right: auto;
     display: flex;
@@ -16,34 +26,51 @@ header{
     align-content: space-around;
     justify-content: space-between;
     align-items: center;
+    padding: 10px;
 }
 .container{
     display: flex;
     flex-wrap: wrap;
     background-color: var(--secondary);
     max-width: 600px;
-    min-width: 390px;
+    min-width: 200px;
+    border-radius: 50px;
     margin-left: auto;
     margin-right: auto;
     flex-direction: column;
     align-items: flex-start;
-    line-height: 0.1;
+    line-height: 3px;
     align-content: center;
     justify-content: center;
+    margin-top: 10px;
+}
+
+.art{
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    align-content: center;
+    justify-content: center;
+    max-width: 200px;
+    min-width: 50px;
 }
 main{
     display: flex;
     flex-direction: row;
     flex-wrap: wrap;
     align-items: flex-start;
-    justify-content: center;
+    justify-content: space-evenly;
+
 }
 
-div {
-    padding-top: 10px;
+h2{
+    text-align: center;
 }
 
-li {
+.skills{
     display: flex;
-    align-content: flex-start;
+    flex-direction: column-reverse;
+    align-items: center;
+    justify-content: center;
 }
