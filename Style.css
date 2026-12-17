@@ -131,4 +131,5 @@ footer{
 .img{
     width: var(--breddimg);
     height: var(--höjdimg);
+    border-radius: 50%;
 }
