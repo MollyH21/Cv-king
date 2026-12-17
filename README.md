@@ -5,7 +5,7 @@
 5. Den ser bra ut på en dator och på en mobil tycker jag. Den ser ur som jag vill.
 
 Adjektiv:
-Glad, kansig, tropiker
+Glad, knasig, tropiker
 
 Jag har valt pastelliga färger man hittar i en regnskog och ett typsnitt som verkar som att ett barn har skrivit eftersom dom båda är barnsliga. Jag tycker också man blir glad av mycket färg så jag har 3 olika färger på bakgrunderna. Sen layouten tog jag inspo från ett cv jag hitta som var mer kreativt och lite "roligare" än sånna man ser överallt.
 Om jag hade en dag till skulle jag fixa att bilden inte är helt centrerad när man ser på mobil, det stör mig. Jag skulle också försöka fatta varför mina bilder på pilar blev så konstiga, iofs så kan de vara för att jag la flex på en bild men den blev lite skum. Jag löste de typ tho så de ser ut som jag vill. 
